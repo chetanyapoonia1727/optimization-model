@@ -1,0 +1,16 @@
+
+Optimization Model Report
+
+Status : Optimal
+
+Optimal Production
+
+Product A : 40
+
+Product B : 20
+
+Maximum Profit : ₹2200.0
+
+Machine Hours Used : 100.0
+
+Labor Hours Used : 80.0
